@@ -25,13 +25,6 @@ background = (
 )
 
 
-audio_path = folder / "birthday.mp3"
-if not audio_path.exists():
-    st.error("Please keep birthday.mp3 in the same folder as boss.py.")
-    st.stop()
-music = base64.b64encode(audio_path.read_bytes()).decode("utf-8")
-music_url = "data:audio/mpeg;base64," + music
-
 # ---------------- CSS ----------------
 
 st.markdown(f"""
