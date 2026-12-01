@@ -60,7 +60,7 @@ html, body {{
 }}
 
 .hero, .card {{
-    background: rgba(255,255,255,.96);
+    background: rgba(255,255,255,.97);
     border: 2px solid #e9a5c7;
     border-radius: 25px;
     padding: 28px 22px;
@@ -70,37 +70,45 @@ html, body {{
 }}
 
 h1, h2, h3 {{
-    color: #8F174F !important;
+    color: #70002F !important;
     font-family: 'Playfair Display', serif;
-    font-weight: bold;
+    font-weight: bold !important;
 }}
+
+/* MAIN TITLE */
 
 .title {{
     font-family: 'Playfair Display', serif;
     font-size: 58px;
-    color: #94134F !important;
+    color: #850039 !important;
     font-weight: bold;
-    text-shadow: 1px 1px 2px #f5c4dc;
     line-height: 1.15;
     margin: 15px 0;
 }}
 
+/* ALL ENGLISH MESSAGES - DARK */
+
 .subtitle {{
-    color: #492033 !important;
-    font-size: 17px;
-    font-weight: 600;
-    line-height: 1.9;
+    color: #260D1B !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    line-height: 1.9 !important;
+    opacity: 1 !important;
+    text-shadow: none !important;
 }}
+
+/* URDU POETRY */
 
 .urdu {{
     direction: rtl;
     font-family: 'Noto Nastaliq Urdu', serif;
     text-align: center;
     font-size: 23px;
-    font-weight: 600;
     line-height: 2.4;
-    color: #741442 !important;
+    color: #35051F !important;
+    font-weight: 600 !important;
     padding: 15px 5px;
+    opacity: 1 !important;
 }}
 
 .ribbon {{
@@ -117,6 +125,8 @@ h1, h2, h3 {{
     font-size: 28px;
     margin: 12px;
 }}
+
+/* BUTTONS */
 
 div.stButton > button {{
     width: 100%;
@@ -135,6 +145,8 @@ div.stButton > button:hover {{
     border: none;
     background: linear-gradient(90deg,#c94385,#861d54);
 }}
+
+/* CAKE */
 
 .cake-area {{
     background: linear-gradient(140deg,#ffe1f0,#fff4d7,#e9dcff);
@@ -229,11 +241,13 @@ div.stButton > button:hover {{
 }}
 
 .small {{
-    color: #65243F !important;
+    color: #35051F !important;
     text-align: center;
     font-size: 13px;
     font-weight: 600;
 }}
+
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {{
 
@@ -250,28 +264,33 @@ div.stButton > button:hover {{
 
     .title {{
         font-size: clamp(34px, 10vw, 43px) !important;
-        color: #94134F !important;
+        color: #850039 !important;
     }}
 
     h1 {{
         font-size: 27px !important;
-        color: #8F174F !important;
+        color: #70002F !important;
     }}
 
     h2 {{
         font-size: 23px !important;
-        color: #8F174F !important;
+        color: #70002F !important;
     }}
+
+    /* PAGE 2 AND PAGE 4 ENGLISH TEXT */
 
     .subtitle {{
-        color: #492033 !important;
-        font-size: 15px !important;
-        font-weight: 600 !important;
-        line-height: 1.9 !important;
+        color: #260D1B !important;
+        font-size: 16px !important;
+        font-weight: 700 !important;
+        line-height: 2 !important;
+        opacity: 1 !important;
     }}
 
+    /* URDU MOBILE TEXT */
+
     .urdu {{
-        color: #741442 !important;
+        color: #35051F !important;
         font-size: 19px !important;
         font-weight: 600 !important;
         line-height: 2.3 !important;
