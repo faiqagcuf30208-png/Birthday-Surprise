@@ -24,7 +24,6 @@ background = (
     "?auto=format&fit=crop&w=1800&q=85"
 )
 
-
 # ---------------- CSS ----------------
 
 st.markdown(f"""
@@ -61,8 +60,8 @@ html, body {{
 }}
 
 .hero, .card {{
-    background: rgba(255,255,255,.93);
-    border: 2px solid #f5c4dc;
+    background: rgba(255,255,255,.96);
+    border: 2px solid #e9a5c7;
     border-radius: 25px;
     padding: 28px 22px;
     text-align: center;
@@ -71,21 +70,25 @@ html, body {{
 }}
 
 h1, h2, h3 {{
-    color: #bb4d83;
+    color: #8F174F !important;
     font-family: 'Playfair Display', serif;
+    font-weight: bold;
 }}
 
 .title {{
     font-family: 'Playfair Display', serif;
     font-size: 58px;
-    color: #c04482;
+    color: #94134F !important;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #f5c4dc;
     line-height: 1.15;
     margin: 15px 0;
 }}
 
 .subtitle {{
-    color: #88516f;
+    color: #492033 !important;
     font-size: 17px;
+    font-weight: 600;
     line-height: 1.9;
 }}
 
@@ -94,8 +97,9 @@ h1, h2, h3 {{
     font-family: 'Noto Nastaliq Urdu', serif;
     text-align: center;
     font-size: 23px;
+    font-weight: 600;
     line-height: 2.4;
-    color: #a43d78;
+    color: #741442 !important;
     padding: 15px 5px;
 }}
 
@@ -104,7 +108,7 @@ h1, h2, h3 {{
     background: #f9d5e7;
     padding: 9px 18px;
     border-radius: 30px;
-    color: #a33d75;
+    color: #72123F !important;
     font-weight: bold;
     font-size: 13px;
 }}
@@ -119,17 +123,17 @@ div.stButton > button {{
     min-height: 48px;
     border: none;
     border-radius: 30px;
-    color: white;
+    color: white !important;
     font-weight: bold;
     font-size: 15px;
-    background: linear-gradient(90deg,#e77db2,#bd4e89);
+    background: linear-gradient(90deg,#d95798,#a52c68);
     box-shadow: 0 5px 15px #c76d9b40;
 }}
 
 div.stButton > button:hover {{
-    color: white;
+    color: white !important;
     border: none;
-    background: linear-gradient(90deg,#d968a2,#a83d78);
+    background: linear-gradient(90deg,#c94385,#861d54);
 }}
 
 .cake-area {{
@@ -225,9 +229,10 @@ div.stButton > button:hover {{
 }}
 
 .small {{
-    color: #a36a89;
+    color: #65243F !important;
     text-align: center;
     font-size: 13px;
+    font-weight: 600;
 }}
 
 @media (max-width: 600px) {{
@@ -245,24 +250,31 @@ div.stButton > button:hover {{
 
     .title {{
         font-size: clamp(34px, 10vw, 43px) !important;
+        color: #94134F !important;
     }}
 
     h1 {{
         font-size: 27px !important;
+        color: #8F174F !important;
     }}
 
     h2 {{
         font-size: 23px !important;
+        color: #8F174F !important;
     }}
 
     .subtitle {{
-        font-size: 14px !important;
-        line-height: 1.8 !important;
+        color: #492033 !important;
+        font-size: 15px !important;
+        font-weight: 600 !important;
+        line-height: 1.9 !important;
     }}
 
     .urdu {{
-        font-size: 18px !important;
-        line-height: 2.2 !important;
+        color: #741442 !important;
+        font-size: 19px !important;
+        font-weight: 600 !important;
+        line-height: 2.3 !important;
         padding: 10px 2px !important;
     }}
 
@@ -519,6 +531,8 @@ elif st.session_state.page == 3:
         st.session_state.page = 1
         st.rerun()
 
+
+# ---------------- FOOTER ----------------
 
 st.markdown("""
 <p class="small">
