@@ -59,6 +59,8 @@ html, body {{
     padding: 20px 16px 35px 16px;
 }}
 
+/* CARDS */
+
 .hero, .card {{
     background: rgba(255,255,255,.97);
     border: 2px solid #e9a5c7;
@@ -69,35 +71,41 @@ html, body {{
     box-shadow: 0 8px 25px #c76d9b30;
 }}
 
-h1, h2, h3 {{
-    color: #70002F !important;
-    font-family: 'Playfair Display', serif;
-    font-weight: bold !important;
-}}
+/* HEADINGS */
 
-/* MAIN TITLE */
+h1, h2, h3 {{
+    color: #851447 !important;
+    -webkit-text-fill-color: #851447 !important;
+    font-family: 'Playfair Display', serif;
+    font-weight: 800 !important;
+}}
 
 .title {{
     font-family: 'Playfair Display', serif;
     font-size: 58px;
-    color: #850039 !important;
+    color: #851447 !important;
+    -webkit-text-fill-color: #851447 !important;
     font-weight: bold;
     line-height: 1.15;
     margin: 15px 0;
 }}
 
-/* ALL ENGLISH MESSAGES - DARK */
+/* ENGLISH MESSAGES - DARK WINE */
 
-.subtitle {{
-    color: #260D1B !important;
+.subtitle,
+p.subtitle,
+.card p,
+.hero p {{
+    color: #581735 !important;
+    -webkit-text-fill-color: #581735 !important;
     font-size: 17px !important;
-    font-weight: 700 !important;
+    font-weight: 800 !important;
     line-height: 1.9 !important;
     opacity: 1 !important;
     text-shadow: none !important;
 }}
 
-/* URDU POETRY */
+/* URDU POETRY - DEEP PLUM */
 
 .urdu {{
     direction: rtl;
@@ -105,11 +113,14 @@ h1, h2, h3 {{
     text-align: center;
     font-size: 23px;
     line-height: 2.4;
-    color: #35051F !important;
-    font-weight: 600 !important;
+    color: #68143F !important;
+    -webkit-text-fill-color: #68143F !important;
+    font-weight: 700 !important;
     padding: 15px 5px;
     opacity: 1 !important;
 }}
+
+/* RIBBON */
 
 .ribbon {{
     display: inline-block;
@@ -117,6 +128,7 @@ h1, h2, h3 {{
     padding: 9px 18px;
     border-radius: 30px;
     color: #72123F !important;
+    -webkit-text-fill-color: #72123F !important;
     font-weight: bold;
     font-size: 13px;
 }}
@@ -240,11 +252,14 @@ div.stButton > button:hover {{
     );
 }}
 
+/* FOOTER */
+
 .small {{
-    color: #35051F !important;
+    color: #68143F !important;
+    -webkit-text-fill-color: #68143F !important;
     text-align: center;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 700;
 }}
 
 /* MOBILE RESPONSIVE */
@@ -264,36 +279,44 @@ div.stButton > button:hover {{
 
     .title {{
         font-size: clamp(34px, 10vw, 43px) !important;
-        color: #850039 !important;
+        color: #851447 !important;
+        -webkit-text-fill-color: #851447 !important;
     }}
 
     h1 {{
         font-size: 27px !important;
-        color: #70002F !important;
+        color: #851447 !important;
+        -webkit-text-fill-color: #851447 !important;
     }}
 
     h2 {{
         font-size: 23px !important;
-        color: #70002F !important;
+        color: #851447 !important;
+        -webkit-text-fill-color: #851447 !important;
     }}
 
-    /* PAGE 2 AND PAGE 4 ENGLISH TEXT */
+    /* MOBILE ENGLISH TEXT */
 
-    .subtitle {{
-        color: #260D1B !important;
+    .subtitle,
+    p.subtitle,
+    .card p,
+    .hero p {{
+        color: #581735 !important;
+        -webkit-text-fill-color: #581735 !important;
         font-size: 16px !important;
-        font-weight: 700 !important;
+        font-weight: 800 !important;
         line-height: 2 !important;
         opacity: 1 !important;
     }}
 
-    /* URDU MOBILE TEXT */
+    /* MOBILE URDU TEXT */
 
     .urdu {{
-        color: #35051F !important;
-        font-size: 19px !important;
-        font-weight: 600 !important;
-        line-height: 2.3 !important;
+        color: #68143F !important;
+        -webkit-text-fill-color: #68143F !important;
+        font-size: 20px !important;
+        font-weight: 700 !important;
+        line-height: 2.5 !important;
         padding: 10px 2px !important;
     }}
 
